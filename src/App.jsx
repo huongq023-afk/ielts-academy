@@ -1143,6 +1143,8 @@ export default function App() {
   const navItems = [
     { id: 'dashboard', label: 'Trang chủ', icon: LayoutDashboard },
     { id: 'reading', label: 'Reading', icon: BookOpen },
+      { id: 'writing', label: 'Writing', icon: FileCheck2 },
+  { id: 'speaking', label: 'Speaking', icon: Sparkles },
     { id: 'listening', label: 'Listening', icon: Headphones },
     { id: 'library', label: 'Thư viện Cambridge', icon: Library },
     { id: 'practice', label: 'Thi thử (Mock)', icon: FileCheck2 },
