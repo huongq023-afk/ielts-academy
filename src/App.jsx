@@ -1437,7 +1437,8 @@ export default function App() {
               </div>
             </div>
           )}
-
+{activeTab === 'writing' && <WritingTab />}
+{activeTab === 'speaking' && <SpeakingTab />}
           {/* ================= 2. READING ================= */}
           {activeTab === 'reading' && (
             <div className="space-y-6">
