@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo } from 'react';
+import WritingTab from './WritingTab';
+import SpeakingTab from './SpeakingTab';
 import {
   BookOpen,
   Headphones,
